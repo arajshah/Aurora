@@ -2,6 +2,7 @@
 
 Creates the app, loads configuration, initialises extensions and login
 handling, registers every blueprint, and creates the database tables.
+The app serves support pages and provides chat functionality through its blueprints.
 """
 from flask import Flask, render_template
 from flask_bootstrap import Bootstrap
