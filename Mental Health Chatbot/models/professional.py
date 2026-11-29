@@ -1,3 +1,7 @@
+"""The Professional model maps mental health professional profiles to the professionals table.
+It links each professional to education, approaches, insurance, languages, reviews, and appointments.
+"""
+
 from extensions import db
 from datetime import datetime
 
