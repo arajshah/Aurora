@@ -3,6 +3,7 @@
 A Flask web application that combines a conversational AI assistant with tools for mood tracking, journaling, community features, mental health resources, and a directory of mental health professionals (including booking flows).
 
 The runnable application lives in the [`Mental Health Chatbot/`](Mental%20Health%20Chatbot/) directory.
+All Python code, templates, and static assets live under that directory.
 
 ## Features
 
