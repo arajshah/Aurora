@@ -3,6 +3,7 @@
 Creates the app, loads configuration, initialises extensions and login
 handling, registers every blueprint, and creates the database tables.
 The app serves support pages and provides chat functionality through its blueprints.
+Every blueprint is registered here, so this file is the single entry point for the app.
 """
 from flask import Flask, render_template
 from flask_bootstrap import Bootstrap
