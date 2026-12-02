@@ -2,6 +2,7 @@
 
 Exposes a single shared SQLAlchemy object that the models import, keeping
 all database setup in one place.
+The object is created once here and imported by every model module.
 """
 from flask_sqlalchemy import SQLAlchemy
 
