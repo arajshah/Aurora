@@ -1,3 +1,6 @@
+// Dashboard page script for the Aurora mental health chatbot.
+// Renders the weekly mood chart and adds hover effects
+// to the support cards on the user dashboard.
 document.addEventListener('DOMContentLoaded', function() {
     // Initialize AOS animations
     AOS.init({
