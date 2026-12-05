@@ -1,3 +1,6 @@
+// Chat page script for the Aurora mental health chatbot.
+// Handles sending messages to the chat endpoint, streaming the
+// assistant reply into the message list, and rendering chat bubbles.
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('chat-form');
     const input = document.getElementById('user-input');
