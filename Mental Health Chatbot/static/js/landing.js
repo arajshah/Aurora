@@ -1,3 +1,6 @@
+// Landing page script for the Aurora mental health chatbot.
+// Initializes the scroll animations and the particle background
+// shown behind the hero content on the landing page.
 document.addEventListener('DOMContentLoaded', function() {
     // Initialize AOS
     AOS.init({
