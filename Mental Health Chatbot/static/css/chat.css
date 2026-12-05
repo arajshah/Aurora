@@ -1,3 +1,6 @@
+/* Chat page styles for the Aurora mental health chatbot.
+   Layout and message bubbles for the conversation view,
+   including the input bar and the typing indicator. */
 .chat-page {
     width: 100%;
     min-height: calc(100vh - 80px); /* Reduced to account for just navbar */
