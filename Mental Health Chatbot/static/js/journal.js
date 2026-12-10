@@ -1,3 +1,6 @@
+// Journal page script for the Aurora mental health app.
+// Handles the journal form, live preview, entry search and sorting,
+// and renders saved entries on the journal page.
 document.addEventListener('DOMContentLoaded', function() {
     // DOM Elements
     const journalForm = document.getElementById('journal-form');
