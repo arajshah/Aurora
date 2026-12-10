@@ -1,3 +1,6 @@
+// Mood tracker script for the Aurora mental health app.
+// Handles the mood slider and form, switches between week, month
+// and all-time views, and renders recent entries and averages.
 document.addEventListener('DOMContentLoaded', function() {
     // DOM Elements
     const moodSlider = document.getElementById('mood_value');
