@@ -41,7 +41,7 @@ class ProductionConfig(Config):
     DEBUG = False
     TESTING = False
 
-# Configuration dictionary
+# Map config names to classes; app.py selects one by name
 config = {
     'development': DevelopmentConfig,
     'testing': TestingConfig,
