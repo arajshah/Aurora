@@ -15,6 +15,7 @@ def home():
     """
     return render_template("landing.html")
 
+# Chat page moved to the conversation controller; kept here for reference.
 # def chat_page():
 #     """
 #     Renders the chat page (GET).
