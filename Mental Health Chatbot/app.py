@@ -7,7 +7,7 @@ Every blueprint is registered here, so this file is the single entry point for t
 """
 from flask import Flask, render_template
 from flask_bootstrap import Bootstrap
-from flask_login import LoginManager  # Add this import
+from flask_login import LoginManager
 from config import config
 from db import db
 
