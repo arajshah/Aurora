@@ -9,6 +9,7 @@ from flask_sqlalchemy import SQLAlchemy
 # Create the SQLAlchemy
 db = SQLAlchemy()
 
+# Legacy dummy implementation below, kept for reference only; the SQLAlchemy instance above is what the app uses.
 # db.py (Enhanced Dummy version with SQLAlchemy attribute placeholders)
 
 # class DummyModel:
