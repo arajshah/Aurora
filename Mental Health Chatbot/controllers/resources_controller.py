@@ -2,6 +2,7 @@
 
 Loads the local resources directory and serves the resource list,
 detail, and bookmarked-resource pages.
+A failed resource file load returns an empty list.
 """
 
 from flask import Blueprint, render_template, abort, request, redirect, url_for, session
