@@ -2,6 +2,7 @@
 
 Serves the landing page plus the referral and work plan pages.
 The chat page itself lives in the conversation controller.
+Each active route renders a template without processing form data.
 """
 
 from flask import Blueprint, render_template
