@@ -3,6 +3,7 @@
 
 Builds a prompt from the user mood and goals, asks the chat
 service for a plan, and returns it as JSON.
+The prompt requests daily self-care tasks, mindfulness exercises, and weekly checkpoints.
 """
 
 
