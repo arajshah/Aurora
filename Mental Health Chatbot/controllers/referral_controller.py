@@ -2,6 +2,7 @@
 
 Reads the local professionals directory and returns the entries
 whose location and specialty match the request.
+Both filters use case-insensitive substring matching.
 """
 
 from flask import Blueprint, request, jsonify
