@@ -1,5 +1,6 @@
 """The Professional model maps mental health professional profiles to the professionals table.
 It links each professional to education, approaches, insurance, languages, reviews, and appointments.
+The Professional model computes the average rating and review count from its associated reviews.
 """
 
 from extensions import db
