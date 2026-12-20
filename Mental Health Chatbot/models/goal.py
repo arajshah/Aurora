@@ -2,6 +2,7 @@
 
 Stores the title, an optional description, a due date, and whether the
 goal is completed, linked to the user who set it.
+New goals are initialized as incomplete.
 """
 from db import db
 from datetime import datetime
