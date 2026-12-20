@@ -3,6 +3,7 @@
 Reads settings from environment variables with local defaults, and defines
 development, testing, and production configs selected by name.
 Settings cover database access, the application secret key, and DeepSeek API and generation parameters.
+The testing configuration uses a separate SQLite database.
 """
 import os
 from dotenv import load_dotenv
