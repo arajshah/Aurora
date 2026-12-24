@@ -2,6 +2,7 @@
 
 Stores the entry title and content with a timestamp, linked to the user
 who wrote it.
+The timestamp defaults to the current local time.
 """
 from db import db
 from datetime import datetime
