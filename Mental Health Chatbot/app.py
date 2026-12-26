@@ -5,6 +5,7 @@ handling, registers every blueprint, and creates the database tables.
 The app serves support pages and provides chat functionality through its blueprints.
 Every blueprint is registered here, so this file is the single entry point for the app.
 The factory loads the development configuration and sets the user login route.
+Running this file directly starts the development server.
 """
 from flask import Flask, render_template
 from flask_bootstrap import Bootstrap
