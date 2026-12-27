@@ -4,6 +4,7 @@ Exposes a single shared SQLAlchemy object that the models import, keeping
 all database setup in one place.
 The object is created once here and imported by every model module.
 The SQLAlchemy instance is created without binding it to a Flask application.
+Models import this shared object instead of creating their own.
 """
 from flask_sqlalchemy import SQLAlchemy
 
