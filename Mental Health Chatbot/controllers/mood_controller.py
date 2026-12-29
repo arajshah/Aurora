@@ -2,6 +2,7 @@
 
 Routes let a logged-in user record a mood score from 1 to 10 with an optional note,
 fetch past entries, and get summary stats such as average, highest, and lowest scores.
+Unauthenticated requests are redirected to login or answered with a 401.
 """
 
 from flask import Blueprint, render_template, request, redirect, url_for, session, jsonify
