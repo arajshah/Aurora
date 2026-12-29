@@ -3,6 +3,7 @@
 Routes let a logged-in user list journal entries, create, edit, and delete them,
 view writing prompts, and manage goals, with a streak helper that counts
 consecutive journaling days.
+Entries are listed newest first.
 """
 
 from flask import Blueprint, render_template, request, redirect, url_for, session, jsonify
