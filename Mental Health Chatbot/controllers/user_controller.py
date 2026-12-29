@@ -1,4 +1,7 @@
-"""User account routes: registration and login."""
+"""User account routes: registration and login.
+
+Registration rejects a username or email that is already taken.
+"""
 
 from flask import Blueprint, render_template, request, redirect, url_for, session, jsonify
 from db import db
