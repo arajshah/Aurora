@@ -7,6 +7,7 @@ Every blueprint is registered here, so this file is the single entry point for t
 The factory loads the development configuration and sets the user login route.
 Running this file directly starts the development server.
 Database tables are created when the app is built.
+Login handling is initialised alongside the other extensions.
 """
 from flask import Flask, render_template
 from flask_bootstrap import Bootstrap
