@@ -5,6 +5,7 @@ all database setup in one place.
 The object is created once here and imported by every model module.
 The SQLAlchemy instance is created without binding it to a Flask application.
 Models import this shared object instead of creating their own.
+The legacy dummy implementation below is kept only for reference.
 """
 from flask_sqlalchemy import SQLAlchemy
 
