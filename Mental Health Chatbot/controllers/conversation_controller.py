@@ -4,6 +4,7 @@ Serves the chat page for signed-in users and streams assistant
 replies as server-sent events, saving each finished exchange to
 the conversation log.
 The send route rejects empty messages before it starts the stream.
+The chat page is served only to signed-in users.
 """
 
 from flask import Blueprint, render_template, request, jsonify, session, redirect, url_for, Response
