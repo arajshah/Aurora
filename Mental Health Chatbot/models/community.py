@@ -1,4 +1,5 @@
 """Forum topic model: title, description, and creation time."""
+# Forum topics belong to the user who created them.
 
 from db import db
 from datetime import datetime
