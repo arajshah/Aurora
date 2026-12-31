@@ -3,6 +3,7 @@
 Records the user message, the assistant response, and when the exchange
 happened, linked to the user who had the conversation.
 The timestamp defaults to the current UTC time.
+Both messages in an exchange are required fields.
 """
 from db import db
 from datetime import datetime
